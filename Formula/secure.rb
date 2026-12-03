@@ -2,28 +2,28 @@
 class Secure < Formula
   desc "Secure.com command line: CVE, software and weakness answers from public data, no account"
   homepage "https://secure.com"
-  version "0.1.9"
+  version "0.1.10"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.9/secure-darwin-arm64.tar.gz"
-      sha256 "ce9f4a155984ed8869c7b0279711a9799445c87ce418b868f74cb9c8e705d2f1"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.10/secure-darwin-arm64.tar.gz"
+      sha256 "18b0c254ba91618fbb2c61976045de83062e96c4e207a190f9e8dbd936716b0b"
     end
     on_intel do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.9/secure-darwin-x64.tar.gz"
-      sha256 "def49c6d14e2c61ea335b24449e760db35e81122f23cf2a5c09a0433efb4cd09"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.10/secure-darwin-x64.tar.gz"
+      sha256 "b51d73743b669efb3088eaf8f6e1804e55a6718b16bf229c12b4da323aa70e01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.9/secure-linux-arm64.tar.gz"
-      sha256 "e960ab5067b23750a2a87018e0378bca48a26208e9f5ff862a8c4a341f2fd8fa"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.10/secure-linux-arm64.tar.gz"
+      sha256 "2c737fa4f052d15699aeabc9d368ad5fd30001ca2e53224bfdb77daab7404371"
     end
     on_intel do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.9/secure-linux-x64.tar.gz"
-      sha256 "fdbecd4d46230e7136cfb910f1b4ad1d92435492e7dc19bc4ea39bbb5ace9f18"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.10/secure-linux-x64.tar.gz"
+      sha256 "4d5197ea74a36a96ba47e699e3471c1fb576ade37df779c574f7f652e9dbbe84"
     end
   end
 
