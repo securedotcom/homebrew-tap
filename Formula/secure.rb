@@ -2,30 +2,30 @@
 class Secure < Formula
   desc "Secure.com command line: CVE, software and weakness answers from public data, no account"
   homepage "https://www.secure.com"
-  version "0.1.22"
+  version "0.1.24"
   # Proprietary: Homebrew has no SPDX id for it, so :cannot_represent is the right value. Terms: LICENSE,
   # https://www.secure.com/terms-and-conditions (customer feedback on 0.1.20, #6f; Majid chose proprietary 2026-12-22).
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.22/secure-darwin-arm64.tar.gz"
-      sha256 "5134b81a34018887f256eb84e607a00e7551e451d75bf8c8f3c51e19567973c7"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.24/secure-darwin-arm64.tar.gz"
+      sha256 "8015c7a9ab7d23a214c07284bb9f4d8b1827a473a303328458ee16b75b55da11"
     end
     on_intel do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.22/secure-darwin-x64.tar.gz"
-      sha256 "6cf23e7b456945b5987fc6f84a8119e2e64e70ccb4d5a37f3b99d553f1eb338e"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.24/secure-darwin-x64.tar.gz"
+      sha256 "d5097d7402d36b44082af4786b855a018b71c7918b78f3032bb5ab5c74cde07d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.22/secure-linux-arm64.tar.gz"
-      sha256 "200b3b860f881ac40fd8038cbc3d7277e86fb1edd7d6b5d5ad4631a119330a39"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.24/secure-linux-arm64.tar.gz"
+      sha256 "b07bbfcc8bf0067c3d6d709be6c35c95eef0f1ab27ef2160ff3f0f0ff2812836"
     end
     on_intel do
-      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.22/secure-linux-x64.tar.gz"
-      sha256 "02025f52c5fe2b24603a7ca6e1817a7e932bdd391398b06cafbb5e754fb7cea7"
+      url "https://github.com/securedotcom/homebrew-tap/releases/download/v0.1.24/secure-linux-x64.tar.gz"
+      sha256 "94c9458afbb83a68a28244bdff98921804aae07d7c64e8c51ae3f74118ae9221"
     end
   end
 
